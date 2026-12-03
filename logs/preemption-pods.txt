@@ -1,0 +1,8 @@
+NAME                      READY   STATUS      RESTARTS   AGE
+high-job-n66nj            1/1     Running     0          2m11s
+mapreduce-part-aa-w8tm8   0/1     Completed   0          90m
+mapreduce-part-ab-sdjtc   0/1     Completed   0          90m
+mapreduce-part-ac-s77tr   0/1     Completed   0          90m
+mapreduce-part-ad-2n2x2   0/1     Completed   0          90m
+mapreduce-worker-sphwd    0/1     Completed   0          100m
+rustfs-6cd69d4bcb-2jjdb   1/1     Running     0          123m

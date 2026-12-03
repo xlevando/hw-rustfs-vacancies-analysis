@@ -1,6 +1,7 @@
 # Данные
 *.csv
 *.dat
+part-*
 
 # Python
 __pycache__/

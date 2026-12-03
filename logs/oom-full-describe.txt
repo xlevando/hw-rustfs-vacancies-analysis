@@ -1,0 +1,68 @@
+Name:             oom-pure-test-g98lc
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:19:44 +0300
+Labels:           batch.kubernetes.io/controller-uid=85793236-3fbf-4182-8aef-9cd2f83916cc
+                  batch.kubernetes.io/job-name=oom-pure-test
+                  controller-uid=85793236-3fbf-4182-8aef-9cd2f83916cc
+                  job-name=oom-pure-test
+Annotations:      <none>
+Status:           Failed
+IP:               10.244.0.4
+IPs:
+  IP:           10.244.0.4
+Controlled By:  Job/oom-pure-test
+Containers:
+  memory-hog:
+    Container ID:  docker://afd124c571708d38ea4387c91cd3bbfa04435edff89f88b18f88ce4995bdeff4
+    Image:         my-mapreduce:latest
+    Image ID:      docker://sha256:bc03995606b107e464553d11a705aedb068c815140c4c0f6f4c707e0647c6fc7
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -c
+      a = bytearray(512 * 1024 * 1024); print('allocated')
+    State:          Terminated
+      Reason:       OOMKilled
+      Exit Code:    137
+      Started:      Thu, 03 Dec 2026 13:19:45 +0300
+      Finished:     Thu, 03 Dec 2026 13:19:46 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  256Mi
+    Requests:
+      cpu:        250m
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-k4l6v (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-k4l6v:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  2m25s  default-scheduler  Successfully assigned default/oom-pure-test-g98lc to minikube
+  Normal  Pulled     2m24s  kubelet            spec.containers{memory-hog}: Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+  Normal  Created    2m24s  kubelet            spec.containers{memory-hog}: Container created
+  Normal  Started    2m24s  kubelet            spec.containers{memory-hog}: Container started
