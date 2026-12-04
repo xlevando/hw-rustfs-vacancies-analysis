@@ -23,3 +23,6 @@ mprofile_*.dat
 
 zookeeper/mr_work_coord/
 data/zoo*/
+
+hw6/warehouse/
+hw6/venv/
