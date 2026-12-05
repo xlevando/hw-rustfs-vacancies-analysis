@@ -1,0 +1,71 @@
+Name:             mapreduce-worker-sphwd
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:47:40 +0300
+Labels:           batch.kubernetes.io/controller-uid=14cbd754-5a58-47c3-a44d-923c90400e34
+                  batch.kubernetes.io/job-name=mapreduce-worker
+                  controller-uid=14cbd754-5a58-47c3-a44d-923c90400e34
+                  job-name=mapreduce-worker
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.244.0.12
+IPs:
+  IP:           10.244.0.12
+Controlled By:  Job/mapreduce-worker
+Containers:
+  worker:
+    Container ID:   docker://55714ae9827dfe596677eaeced12277a4e80db6f367af68c40a2c1a8aa9c2b4b
+    Image:          my-mapreduce:latest
+    Image ID:       docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:           <none>
+    Host Port:      <none>
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Thu, 03 Dec 2026 13:47:40 +0300
+      Finished:     Thu, 03 Dec 2026 13:47:46 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  1Gi
+    Requests:
+      cpu:     250m
+      memory:  512Mi
+    Environment:
+      S3_ENDPOINT:    http://rustfs-service:9000
+      S3_BUCKET:      hh-lake
+      S3_KEY:         cpp_vacancies.csv
+      S3_ACCESS_KEY:  rustfsadmin
+      S3_SECRET_KEY:  rustfsadmin
+      REDUCERS:       8
+      SPLIT:          4194304
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-tcgxv (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-tcgxv:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age   From               Message
+  ----    ------     ----  ----               -------
+  Normal  Scheduled  3m8s  default-scheduler  Successfully assigned default/mapreduce-worker-sphwd to minikube
+  Normal  Pulled     3m8s  kubelet            spec.containers{worker}: Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+  Normal  Created    3m8s  kubelet            spec.containers{worker}: Container created
+  Normal  Started    3m8s  kubelet            spec.containers{worker}: Container started
