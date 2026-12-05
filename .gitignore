@@ -1,7 +1,7 @@
 # Данные
 *.csv
-*.tsv
 *.dat
+part-*
 
 # Python
 __pycache__/
@@ -20,3 +20,6 @@ mprofile_*.dat
 .DS_Store
 .vscode/
 .idea/
+
+zookeeper/mr_work_coord/
+data/zoo*/

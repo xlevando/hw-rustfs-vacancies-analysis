@@ -1,0 +1,432 @@
+Name:                 high-job-n66nj
+Namespace:            default
+Priority:             1000
+Priority Class Name:  high-priority
+Service Account:      default
+Node:                 minikube/192.168.49.2
+Start Time:           Thu, 03 Dec 2026 15:26:05 +0300
+Labels:               batch.kubernetes.io/controller-uid=064e3896-a33e-4c88-a848-2fe1ea735a74
+                      batch.kubernetes.io/job-name=high-job
+                      controller-uid=064e3896-a33e-4c88-a848-2fe1ea735a74
+                      job-name=high-job
+Annotations:          <none>
+Status:               Running
+IP:                   10.244.0.21
+IPs:
+  IP:           10.244.0.21
+Controlled By:  Job/high-job
+Containers:
+  worker:
+    Container ID:  docker://23e4856dad140bb7a136c70c10ac631079deb980e89798889a731ebeb9a04209
+    Image:         my-mapreduce:latest
+    Image ID:      docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      sleep
+      300
+    State:          Running
+      Started:      Thu, 03 Dec 2026 15:26:05 +0300
+    Ready:          True
+    Restart Count:  0
+    Requests:
+      cpu:        1
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-59w8w (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-59w8w:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             mapreduce-part-aa-w8tm8
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:57:37 +0300
+Labels:           batch.kubernetes.io/controller-uid=f615b661-6baa-420c-a5f6-043005982484
+                  batch.kubernetes.io/job-name=mapreduce-part-aa
+                  controller-uid=f615b661-6baa-420c-a5f6-043005982484
+                  job-name=mapreduce-part-aa
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.244.0.17
+IPs:
+  IP:           10.244.0.17
+Controlled By:  Job/mapreduce-part-aa
+Containers:
+  worker:
+    Container ID:   docker://26649e431943b43c53b809bc18dfea89652526d70a569e97745bbddb054de0d5
+    Image:          my-mapreduce:latest
+    Image ID:       docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:           <none>
+    Host Port:      <none>
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Thu, 03 Dec 2026 13:57:38 +0300
+      Finished:     Thu, 03 Dec 2026 13:57:39 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  1Gi
+    Requests:
+      cpu:     250m
+      memory:  512Mi
+    Environment:
+      S3_ENDPOINT:    http://rustfs-service:9000
+      S3_BUCKET:      hh-lake
+      S3_KEY:         part-aa
+      S3_ACCESS_KEY:  rustfsadmin
+      S3_SECRET_KEY:  rustfsadmin
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-rc8c7 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-rc8c7:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             mapreduce-part-ab-sdjtc
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:57:37 +0300
+Labels:           batch.kubernetes.io/controller-uid=814ab3ea-193c-484f-b69b-c1d9b113087a
+                  batch.kubernetes.io/job-name=mapreduce-part-ab
+                  controller-uid=814ab3ea-193c-484f-b69b-c1d9b113087a
+                  job-name=mapreduce-part-ab
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.244.0.16
+IPs:
+  IP:           10.244.0.16
+Controlled By:  Job/mapreduce-part-ab
+Containers:
+  worker:
+    Container ID:   docker://fa269e6a01dac563984d93e43ef374ba21c755e6ad2c9af753d386d38eb4f70d
+    Image:          my-mapreduce:latest
+    Image ID:       docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:           <none>
+    Host Port:      <none>
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Thu, 03 Dec 2026 13:57:38 +0300
+      Finished:     Thu, 03 Dec 2026 13:57:40 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  1Gi
+    Requests:
+      cpu:     250m
+      memory:  512Mi
+    Environment:
+      S3_ENDPOINT:    http://rustfs-service:9000
+      S3_BUCKET:      hh-lake
+      S3_KEY:         part-ab
+      S3_ACCESS_KEY:  rustfsadmin
+      S3_SECRET_KEY:  rustfsadmin
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-c2t4c (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-c2t4c:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             mapreduce-part-ac-s77tr
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:57:37 +0300
+Labels:           batch.kubernetes.io/controller-uid=b9b6739a-a783-4f11-8fe7-5ac21ab23c66
+                  batch.kubernetes.io/job-name=mapreduce-part-ac
+                  controller-uid=b9b6739a-a783-4f11-8fe7-5ac21ab23c66
+                  job-name=mapreduce-part-ac
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.244.0.15
+IPs:
+  IP:           10.244.0.15
+Controlled By:  Job/mapreduce-part-ac
+Containers:
+  worker:
+    Container ID:   docker://ccf1853950ff49cb35c1a56a99e27203ec67b1e47feae01d5e4d3588382f8cf8
+    Image:          my-mapreduce:latest
+    Image ID:       docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:           <none>
+    Host Port:      <none>
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Thu, 03 Dec 2026 13:57:38 +0300
+      Finished:     Thu, 03 Dec 2026 13:57:40 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  1Gi
+    Requests:
+      cpu:     250m
+      memory:  512Mi
+    Environment:
+      S3_ENDPOINT:    http://rustfs-service:9000
+      S3_BUCKET:      hh-lake
+      S3_KEY:         part-ac
+      S3_ACCESS_KEY:  rustfsadmin
+      S3_SECRET_KEY:  rustfsadmin
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-5v2kg (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-5v2kg:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             mapreduce-part-ad-2n2x2
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:57:37 +0300
+Labels:           batch.kubernetes.io/controller-uid=b35a70c5-1c86-4d6e-8c85-cbf3c0c12c52
+                  batch.kubernetes.io/job-name=mapreduce-part-ad
+                  controller-uid=b35a70c5-1c86-4d6e-8c85-cbf3c0c12c52
+                  job-name=mapreduce-part-ad
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.244.0.14
+IPs:
+  IP:           10.244.0.14
+Controlled By:  Job/mapreduce-part-ad
+Containers:
+  worker:
+    Container ID:   docker://b4ff514777e4e65e0013d3de28ef98d7b5464bae437edc6a1a10cd917657f3ac
+    Image:          my-mapreduce:latest
+    Image ID:       docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:           <none>
+    Host Port:      <none>
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Thu, 03 Dec 2026 13:57:38 +0300
+      Finished:     Thu, 03 Dec 2026 13:57:40 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  1Gi
+    Requests:
+      cpu:     250m
+      memory:  512Mi
+    Environment:
+      S3_ENDPOINT:    http://rustfs-service:9000
+      S3_BUCKET:      hh-lake
+      S3_KEY:         part-ad
+      S3_ACCESS_KEY:  rustfsadmin
+      S3_SECRET_KEY:  rustfsadmin
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-jn8qx (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-jn8qx:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             mapreduce-worker-sphwd
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:47:40 +0300
+Labels:           batch.kubernetes.io/controller-uid=14cbd754-5a58-47c3-a44d-923c90400e34
+                  batch.kubernetes.io/job-name=mapreduce-worker
+                  controller-uid=14cbd754-5a58-47c3-a44d-923c90400e34
+                  job-name=mapreduce-worker
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.244.0.12
+IPs:
+  IP:           10.244.0.12
+Controlled By:  Job/mapreduce-worker
+Containers:
+  worker:
+    Container ID:   docker://55714ae9827dfe596677eaeced12277a4e80db6f367af68c40a2c1a8aa9c2b4b
+    Image:          my-mapreduce:latest
+    Image ID:       docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:           <none>
+    Host Port:      <none>
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Thu, 03 Dec 2026 13:47:40 +0300
+      Finished:     Thu, 03 Dec 2026 13:47:46 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     500m
+      memory:  1Gi
+    Requests:
+      cpu:     250m
+      memory:  512Mi
+    Environment:
+      S3_ENDPOINT:    http://rustfs-service:9000
+      S3_BUCKET:      hh-lake
+      S3_KEY:         cpp_vacancies.csv
+      S3_ACCESS_KEY:  rustfsadmin
+      S3_SECRET_KEY:  rustfsadmin
+      REDUCERS:       8
+      SPLIT:          4194304
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-tcgxv (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-tcgxv:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+
+
+Name:             rustfs-6cd69d4bcb-2jjdb
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 03 Dec 2026 13:24:33 +0300
+Labels:           app=rustfs
+                  pod-template-hash=6cd69d4bcb
+Annotations:      <none>
+Status:           Running
+IP:               10.244.0.5
+IPs:
+  IP:           10.244.0.5
+Controlled By:  ReplicaSet/rustfs-6cd69d4bcb
+Containers:
+  rustfs:
+    Container ID:   docker://7a82fdaaba8413c43a463a82f22a0589166a096682f8c6addedfe8611622e259
+    Image:          rustfs/rustfs:latest
+    Image ID:       docker-pullable://rustfs/rustfs@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c
+    Port:           9000/TCP
+    Host Port:      0/TCP
+    State:          Running
+      Started:      Thu, 03 Dec 2026 13:24:40 +0300
+    Ready:          True
+    Restart Count:  0
+    Environment:
+      RUSTFS_ACCESS_KEY:  rustfsadmin
+      RUSTFS_SECRET_KEY:  rustfsadmin
+    Mounts:
+      /data from data (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-wxfzv (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  data:
+    Type:       PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:  rustfs-data
+    ReadOnly:   false
+  kube-api-access-wxfzv:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
