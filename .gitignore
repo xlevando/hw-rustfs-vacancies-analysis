@@ -1,5 +1,7 @@
 # Данные
 *.csv
+!answers_llm_export.csv
+!long_test_results.csv
 *.dat
 part-*
 

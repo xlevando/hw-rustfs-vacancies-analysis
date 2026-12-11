@@ -1,0 +1,3 @@
+
+GROUP               TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+iceberg-sink-llm-v3 answers         0          150             150             0               kafka-python-3.0.13-8b551775-1c67-4ce1-ac92-b2cad93039a2 /172.217.19.241 kafka-python-3.0.13
