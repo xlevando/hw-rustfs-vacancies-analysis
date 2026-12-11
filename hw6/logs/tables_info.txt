@@ -1,0 +1,22 @@
+=== bronze.vacancies_raw ===
+  строк: 229388
+  колонки: ['source', 'vacancy_id', 'status', 'snapshot_date', 'published_at', 'area', 'employer_id', 'employer_inn', 'employer_ogrn', 'employer_name', 'name', 'role', 'sphere', 'salary_from', 'salary_to', 'currency', 'gross', 'experience', 'schedule', 'employment', 'key_skills', 'description', 'url']
+  партиции: []
+
+=== silver.vacancies_clean ===
+  строк: 5720
+  колонки: ['vacancy_id', 'name', 'role', 'area', 'published_at_ts', 'month', 'salary_from_num', 'salary_to_num', 'salary_net', 'currency', 'gross', 'experience', 'schedule', 'employment', 'key_skills', 'skills_str', 'description', 'url']
+  партиции: [
+  1000: published_month: month(5)
+]
+
+=== gold.salary_by_skills ===
+  строк: 4069
+  колонки: ['skill_stack', 'vacancy_count', 'median_salary']
+  партиции: []
+
+=== gold.salary_by_skills_v10 ===
+  строк: 28190
+  колонки: ['skill_stack', 'vacancy_count', 'median_salary']
+  партиции: []
+

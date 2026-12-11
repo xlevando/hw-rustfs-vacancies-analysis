@@ -1,0 +1,19 @@
+Всего строк: 150
+Уникальных vacancy_id: 150
+Дубликатов: 0
+
+Распределение grade:
+grade
+senior     140
+middle       7
+junior       2
+unknown      1
+
+Распределение work_format:
+work_format
+удалённо      99
+гибрид        23
+офис          22
+не указано     6
+
+Модель: ['llama3.2:3b']

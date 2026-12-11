@@ -1,0 +1,14 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/05 00:21:51 WARN Utils: Your hostname, MacBook-Pro-Ksenia.local, resolves to a loopback address: 127.0.0.1; using 192.168.0.107 instead (on interface en0)
+26/12/05 00:21:51 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/05 00:21:52 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 1:================>                                        (4 + 10) / 14]                                                                                [Stage 15:========>                                               (2 + 12) / 14][Stage 15:============>                                           (3 + 11) / 14][Stage 15:================>                                       (4 + 10) / 14][Stage 15:====================================>                    (9 + 5) / 14][Stage 15:================================================>       (12 + 2) / 14]                                                                                [Stage 18:============>                                           (3 + 11) / 14][Stage 18:================>                                       (4 + 10) / 14][Stage 18:====================>                                    (5 + 9) / 14][Stage 18:====================================>                    (9 + 5) / 14]                                                                                [Stage 54:============>                                           (3 + 11) / 14][Stage 54:================>                                       (4 + 10) / 14][Stage 54:====================>                                    (5 + 9) / 14][Stage 54:====================================>                    (9 + 5) / 14][Stage 54:============================================>           (11 + 3) / 14]                                                                                [Stage 65:============>                                           (3 + 11) / 14][Stage 65:================>                                       (4 + 10) / 14][Stage 65:====================================>                    (9 + 5) / 14]                                                                                Обучение: None … 2024-07 (9 мес.)
+Тест: ['2024-08', '2024-09']
+Train: 759311 строк, Test: 393282 строк
+
+AUC: 0.8106
+Accuracy: 0.9705 (381672/393282)

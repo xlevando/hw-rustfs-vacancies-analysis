@@ -1,7 +1,9 @@
 # Данные
 *.csv
-*.tsv
+!answers_llm_export.csv
+!long_test_results.csv
 *.dat
+part-*
 
 # Python
 __pycache__/
@@ -20,3 +22,9 @@ mprofile_*.dat
 .DS_Store
 .vscode/
 .idea/
+
+zookeeper/mr_work_coord/
+data/zoo*/
+
+hw6/warehouse/
+hw6/venv/

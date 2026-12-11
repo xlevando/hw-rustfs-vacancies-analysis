@@ -1,0 +1,43 @@
+Скачиваю s3://hh-lake/cpp_vacancies.csv...
+Файл загружен: /app/cpp_vacancies.csv (20.0 МБ)
+Чанков: 5, редьюсеров: 8, воркеров: 5
+Время MapReduce: 4.11 сек
+Промежуточных записей: 328,081
+
+Топ-10: ОДИНОЧНЫЕ НАВЫКИ
+  linux: 1700
+  git: 959
+  python: 636
+  qt: 571
+  stl: 394
+  sql: 353
+  ооп: 336
+  разработка по: 329
+  postgresql: 303
+  английский язык: 245
+
+Топ-10: ПАРЫ НАВЫКОВ
+  git&linux: 596
+  linux&python: 327
+  linux&qt: 321
+  git&qt: 225
+  linux&stl: 216
+  linux&tcp/ip: 187
+  git&python: 182
+  linux&ооп: 164
+  bash&linux: 162
+  git&ооп: 162
+
+Топ-10: ТРОЙКИ НАВЫКОВ
+  git&linux&qt: 149
+  git&linux&python: 124
+  git&linux&ооп: 98
+  git&linux&postgresql: 95
+  bash&linux&python: 87
+  bash&git&linux: 78
+  git&qt&ооп: 78
+  boost&linux&stl: 76
+  git&linux&tcp/ip: 75
+  linux&qt&ооп: 75
+
+Результат сохранён: /app/mapreduce_result.tsv

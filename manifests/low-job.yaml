@@ -1,0 +1,17 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: low-job
+spec:
+  template:
+    spec:
+      priorityClassName: low-priority
+      containers:
+        - name: worker
+          image: my-mapreduce:latest
+          imagePullPolicy: Never
+          command: ["sleep", "600"]
+          resources:
+            requests: { cpu: "10000m", memory: "128Mi" }
+      restartPolicy: Never
+  backoffLimit: 0
