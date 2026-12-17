@@ -1,0 +1,5 @@
+NAME                STATUS    COMPLETIONS   DURATION   AGE
+mapreduce-part-aa   Failed    0/1           6s         6s
+mapreduce-part-ab   Failed    0/1           6s         6s
+mapreduce-part-ac   Running   0/1           6s         6s
+mapreduce-part-ad   Running   0/1           6s         6s

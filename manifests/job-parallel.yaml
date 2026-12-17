@@ -1,0 +1,91 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: mapreduce-part-aa
+spec:
+  template:
+    spec:
+      containers:
+        - name: worker
+          image: my-mapreduce:latest
+          imagePullPolicy: Never
+          resources:
+            requests: { memory: "512Mi", cpu: "250m" }
+            limits:   { memory: "1Gi",   cpu: "500m" }
+          env:
+            - { name: S3_ENDPOINT,   value: "http://rustfs-service:9000" }
+            - { name: S3_BUCKET,     value: "hh-lake" }
+            - { name: S3_KEY,        value: "part-aa" }
+            - { name: S3_ACCESS_KEY, value: "rustfsadmin" }
+            - { name: S3_SECRET_KEY, value: "rustfsadmin" }
+      restartPolicy: Never
+  backoffLimit: 0
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: mapreduce-part-ab
+spec:
+  template:
+    spec:
+      containers:
+        - name: worker
+          image: my-mapreduce:latest
+          imagePullPolicy: Never
+          resources:
+            requests: { memory: "512Mi", cpu: "250m" }
+            limits:   { memory: "1Gi",   cpu: "500m" }
+          env:
+            - { name: S3_ENDPOINT,   value: "http://rustfs-service:9000" }
+            - { name: S3_BUCKET,     value: "hh-lake" }
+            - { name: S3_KEY,        value: "part-ab" }
+            - { name: S3_ACCESS_KEY, value: "rustfsadmin" }
+            - { name: S3_SECRET_KEY, value: "rustfsadmin" }
+      restartPolicy: Never
+  backoffLimit: 0
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: mapreduce-part-ac
+spec:
+  template:
+    spec:
+      containers:
+        - name: worker
+          image: my-mapreduce:latest
+          imagePullPolicy: Never
+          resources:
+            requests: { memory: "512Mi", cpu: "250m" }
+            limits:   { memory: "1Gi",   cpu: "500m" }
+          env:
+            - { name: S3_ENDPOINT,   value: "http://rustfs-service:9000" }
+            - { name: S3_BUCKET,     value: "hh-lake" }
+            - { name: S3_KEY,        value: "part-ac" }
+            - { name: S3_ACCESS_KEY, value: "rustfsadmin" }
+            - { name: S3_SECRET_KEY, value: "rustfsadmin" }
+      restartPolicy: Never
+  backoffLimit: 0
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: mapreduce-part-ad
+spec:
+  template:
+    spec:
+      containers:
+        - name: worker
+          image: my-mapreduce:latest
+          imagePullPolicy: Never
+          resources:
+            requests: { memory: "512Mi", cpu: "250m" }
+            limits:   { memory: "1Gi",   cpu: "500m" }
+          env:
+            - { name: S3_ENDPOINT,   value: "http://rustfs-service:9000" }
+            - { name: S3_BUCKET,     value: "hh-lake" }
+            - { name: S3_KEY,        value: "part-ad" }
+            - { name: S3_ACCESS_KEY, value: "rustfsadmin" }
+            - { name: S3_SECRET_KEY, value: "rustfsadmin" }
+      restartPolicy: Never
+  backoffLimit: 0

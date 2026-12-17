@@ -1,0 +1,7 @@
+Name:            compute-quota
+Namespace:       quota-demo
+Resource         Used  Hard
+--------         ----  ----
+pods             0     2
+requests.cpu     0     1
+requests.memory  0     1Gi

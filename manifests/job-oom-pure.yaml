@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: oom-pure-test
+spec:
+  template:
+    spec:
+      containers:
+        - name: memory-hog
+          image: my-mapreduce:latest
+          imagePullPolicy: Never
+          command: ["python", "-c", "a = bytearray(512 * 1024 * 1024); print('allocated')"]
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "250m"
+            limits:
+              memory: "256Mi"
+              cpu: "500m"
+      restartPolicy: Never
+  backoffLimit: 0
