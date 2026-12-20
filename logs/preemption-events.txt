@@ -1,0 +1,40 @@
+90m         Normal    Pulled                  pod/mapreduce-part-ab-sdjtc         Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+90m         Normal    Created                 pod/mapreduce-part-ab-sdjtc         Container created
+90m         Normal    Started                 pod/mapreduce-part-ab-sdjtc         Container started
+90m         Normal    Created                 pod/mapreduce-part-ac-s77tr         Container created
+90m         Normal    Pulled                  pod/mapreduce-part-aa-w8tm8         Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+90m         Normal    Completed               job/mapreduce-part-ac               Job completed
+90m         Normal    Completed               job/mapreduce-part-ad               Job completed
+90m         Normal    Completed               job/mapreduce-part-ab               Job completed
+90m         Normal    Completed               job/mapreduce-part-aa               Job completed
+12m         Warning   FailedCreate            job/cpu-hungry                      Error creating: Unauthorized
+12m         Normal    Scheduled               pod/cpu-hungry-58pcn                Successfully assigned default/cpu-hungry-58pcn to minikube
+12m         Normal    SuccessfulCreate        job/cpu-hungry                      Created pod: cpu-hungry-58pcn
+12m         Normal    Pulled                  pod/cpu-hungry-58pcn                Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+12m         Normal    Created                 pod/cpu-hungry-58pcn                Container created
+12m         Normal    Started                 pod/cpu-hungry-58pcn                Container started
+12m         Warning   BackoffLimitExceeded    job/cpu-hungry                      Job has reached the specified backoff limit
+10m         Normal    SuccessfulCreate        job/cpu-hungry                      Created pod: cpu-hungry-x9cff
+10m         Warning   FailedScheduling        pod/cpu-hungry-x9cff                0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
+4m30s       Normal    SuccessfulCreate        job/low-job                         Created pod: low-job-gk8d5
+4m30s       Warning   FailedScheduling        pod/low-job-gk8d5                   0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 Insufficient cpu.
+4m22s       Normal    SuccessfulCreate        job/high-job                        Created pod: high-job-s9hx9
+4m22s       Normal    Pulled                  pod/high-job-s9hx9                  Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+4m22s       Normal    Scheduled               pod/high-job-s9hx9                  Successfully assigned default/high-job-s9hx9 to minikube
+4m21s       Normal    Started                 pod/high-job-s9hx9                  Container started
+4m21s       Normal    Created                 pod/high-job-s9hx9                  Container created
+2m31s       Normal    Killing                 pod/high-job-s9hx9                  Stopping container worker
+2m31s       Normal    Scheduled               pod/low-job-zxqmd                   Successfully assigned default/low-job-zxqmd to minikube
+2m31s       Normal    SuccessfulCreate        job/low-job                         Created pod: low-job-zxqmd
+2m30s       Normal    Pulled                  pod/low-job-zxqmd                   Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+2m30s       Normal    Created                 pod/low-job-zxqmd                   Container created
+2m30s       Normal    Started                 pod/low-job-zxqmd                   Container started
+2m20s       Normal    Killing                 pod/low-job-zxqmd                   Stopping container worker
+2m20s       Warning   FailedScheduling        pod/high-job-n66nj                  0/1 nodes are available: 1 Insufficient cpu. preemption: found a potential placement for pod on node minikube, preempting 1 victims
+2m20s       Normal    SuccessfulCreate        job/high-job                        Created pod: high-job-n66nj
+2m20s       Normal    Preempted               pod/low-job-zxqmd                   Preempted by pod 0073aa13-5bed-494a-aa8c-7235280e20c2 on node minikube
+2m          Normal    Scheduled               pod/high-job-n66nj                  Successfully assigned default/high-job-n66nj to minikube
+2m          Normal    Pulled                  pod/high-job-n66nj                  Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+2m          Normal    Created                 pod/high-job-n66nj                  Container created
+2m          Normal    Started                 pod/high-job-n66nj                  Container started
+108s        Warning   BackoffLimitExceeded    job/low-job                         Job has reached the specified backoff limit

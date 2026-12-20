@@ -1,0 +1,3 @@
+NAME                       READY   STATUS      RESTARTS   AGE
+mapreduce-oom-test-k94l8   0/1     Error       0          6m12s
+oom-pure-test-g98lc        0/1     OOMKilled   0          2m19s

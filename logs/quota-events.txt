@@ -1,0 +1,19 @@
+LAST SEEN   TYPE      REASON                 OBJECT                        MESSAGE
+6s          Normal    Created                pod/mapreduce-part-ab-xkmk8   Container created
+6s          Warning   FailedCreate           job/mapreduce-part-ac         Error creating: pods "mapreduce-part-ac-wlsgk" is forbidden: exceeded quota: compute-quota, requested: pods=1,requests.memory=512Mi, used: pods=2,requests.memory=1Gi, limited: pods=2,requests.memory=1Gi
+6s          Normal    Created                pod/mapreduce-part-aa-2bj2v   Container created
+6s          Warning   FailedCreate           job/mapreduce-part-ad         Error creating: pods "mapreduce-part-ad-5x76x" is forbidden: exceeded quota: compute-quota, requested: pods=1,requests.memory=512Mi, used: pods=2,requests.memory=1Gi, limited: pods=2,requests.memory=1Gi
+6s          Normal    SuccessfulCreate       job/mapreduce-part-aa         Created pod: mapreduce-part-aa-2bj2v
+6s          Normal    Scheduled              pod/mapreduce-part-aa-2bj2v   Successfully assigned quota-demo/mapreduce-part-aa-2bj2v to minikube
+6s          Normal    Scheduled              pod/mapreduce-part-ab-xkmk8   Successfully assigned quota-demo/mapreduce-part-ab-xkmk8 to minikube
+6s          Normal    Pulled                 pod/mapreduce-part-ab-xkmk8   Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+6s          Normal    Pulled                 pod/mapreduce-part-aa-2bj2v   Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+6s          Normal    SuccessfulCreate       job/mapreduce-part-ab         Created pod: mapreduce-part-ab-xkmk8
+5s          Warning   FailedCreate           job/mapreduce-part-ac         Error creating: pods "mapreduce-part-ac-hlkh5" is forbidden: exceeded quota: compute-quota, requested: pods=1,requests.memory=512Mi, used: pods=2,requests.memory=1Gi, limited: pods=2,requests.memory=1Gi
+5s          Normal    Started                pod/mapreduce-part-ab-xkmk8   Container started
+5s          Normal    Started                pod/mapreduce-part-aa-2bj2v   Container started
+5s          Warning   FailedCreate           job/mapreduce-part-ad         Error creating: pods "mapreduce-part-ad-4t4tw" is forbidden: exceeded quota: compute-quota, requested: pods=1,requests.memory=512Mi, used: pods=2,requests.memory=1Gi, limited: pods=2,requests.memory=1Gi
+3s          Warning   FailedCreate           job/mapreduce-part-ac         Error creating: pods "mapreduce-part-ac-klkc8" is forbidden: exceeded quota: compute-quota, requested: pods=1,requests.memory=512Mi, used: pods=2,requests.memory=1Gi, limited: pods=2,requests.memory=1Gi
+3s          Warning   FailedCreate           job/mapreduce-part-ad         Error creating: pods "mapreduce-part-ad-hqs56" is forbidden: exceeded quota: compute-quota, requested: pods=1,requests.memory=512Mi, used: pods=2,requests.memory=1Gi, limited: pods=2,requests.memory=1Gi
+2s          Warning   BackoffLimitExceeded   job/mapreduce-part-ab         Job has reached the specified backoff limit
+2s          Warning   BackoffLimitExceeded   job/mapreduce-part-aa         Job has reached the specified backoff limit

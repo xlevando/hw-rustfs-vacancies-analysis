@@ -1,13 +1,15 @@
-ENDPOINT = "http://localhost:9000"
-ACCESS_KEY = "YOUR_ACCESS_KEY"
-SECRET_KEY = "YOUR_SECRET_KEY"
+import os
 
-BUCKET = "hh-lake"
-OBJECT_KEY = "cpp_vacancies.csv"
+ENDPOINT = os.getenv("S3_ENDPOINT", "http://localhost:9000")
+ACCESS_KEY = os.getenv("S3_ACCESS_KEY", "rustfsadmin")
+SECRET_KEY = os.getenv("S3_SECRET_KEY", "rustfsadmin")
+
+BUCKET = os.getenv("S3_BUCKET", "hh-lake")
+OBJECT_KEY = os.getenv("S3_KEY", "cpp_vacancies.csv")
 
 CSV_SEP = "\t"
 CSV_ENCODING = "utf-8-sig"
 
-# файл всего 20 мб , для наглядности взят маленький размер сплита
-SPLIT = 4 * 1024 * 1024
-REDUCERS = 8
+# размер сплита в байтах (4 MB)
+SPLIT = int(os.getenv("SPLIT", str(4 * 1024 * 1024)))
+REDUCERS = int(os.getenv("REDUCERS", "8"))
