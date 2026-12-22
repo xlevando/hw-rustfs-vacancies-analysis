@@ -1,0 +1,8 @@
+NAME                 STATUS     COMPLETIONS   DURATION   AGE   CONTAINERS   IMAGES                SELECTOR
+mapreduce-oom-test   Failed     0/1           42m        42m   worker       my-mapreduce:latest   batch.kubernetes.io/controller-uid=62222987-fe0f-4361-8bd7-10d16abf633b
+mapreduce-part-aa    Complete   1/1           5s         52s   worker       my-mapreduce:latest   batch.kubernetes.io/controller-uid=f615b661-6baa-420c-a5f6-043005982484
+mapreduce-part-ab    Complete   1/1           5s         52s   worker       my-mapreduce:latest   batch.kubernetes.io/controller-uid=814ab3ea-193c-484f-b69b-c1d9b113087a
+mapreduce-part-ac    Complete   1/1           5s         52s   worker       my-mapreduce:latest   batch.kubernetes.io/controller-uid=b9b6739a-a783-4f11-8fe7-5ac21ab23c66
+mapreduce-part-ad    Complete   1/1           5s         52s   worker       my-mapreduce:latest   batch.kubernetes.io/controller-uid=b35a70c5-1c86-4d6e-8c85-cbf3c0c12c52
+mapreduce-worker     Complete   1/1           9s         10m   worker       my-mapreduce:latest   batch.kubernetes.io/controller-uid=14cbd754-5a58-47c3-a44d-923c90400e34
+oom-pure-test        Failed     0/1           38m        38m   memory-hog   my-mapreduce:latest   batch.kubernetes.io/controller-uid=85793236-3fbf-4182-8aef-9cd2f83916cc

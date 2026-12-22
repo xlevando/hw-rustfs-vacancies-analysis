@@ -1,0 +1,17 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cpu-hungry
+spec:
+  template:
+    spec:
+      containers:
+        - name: worker
+          image: my-mapreduce:latest
+          imagePullPolicy: Never
+          resources:
+            requests:
+              cpu: "20"
+              memory: "128Mi"
+      restartPolicy: Never
+  backoffLimit: 0

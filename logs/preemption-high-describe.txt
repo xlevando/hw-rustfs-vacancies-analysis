@@ -1,0 +1,63 @@
+Name:                 high-job-n66nj
+Namespace:            default
+Priority:             1000
+Priority Class Name:  high-priority
+Service Account:      default
+Node:                 minikube/192.168.49.2
+Start Time:           Thu, 03 Dec 2026 15:26:05 +0300
+Labels:               batch.kubernetes.io/controller-uid=064e3896-a33e-4c88-a848-2fe1ea735a74
+                      batch.kubernetes.io/job-name=high-job
+                      controller-uid=064e3896-a33e-4c88-a848-2fe1ea735a74
+                      job-name=high-job
+Annotations:          <none>
+Status:               Running
+IP:                   10.244.0.21
+IPs:
+  IP:           10.244.0.21
+Controlled By:  Job/high-job
+Containers:
+  worker:
+    Container ID:  docker://23e4856dad140bb7a136c70c10ac631079deb980e89798889a731ebeb9a04209
+    Image:         my-mapreduce:latest
+    Image ID:      docker://sha256:e43c621c04fbb1e9a27c16cbb7adcd77baa4565ea096f8c9ac89bc8dfe5eb184
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      sleep
+      300
+    State:          Running
+      Started:      Thu, 03 Dec 2026 15:26:05 +0300
+    Ready:          True
+    Restart Count:  0
+    Requests:
+      cpu:        1
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-59w8w (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-59w8w:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age    From               Message
+  ----     ------            ----   ----               -------
+  Warning  FailedScheduling  2m26s  default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: found a potential placement for pod on node minikube, preempting 1 victims
+  Normal   Scheduled         2m6s   default-scheduler  Successfully assigned default/high-job-n66nj to minikube
+  Normal   Pulled            2m6s   kubelet            spec.containers{worker}: Container image "my-mapreduce:latest" already present on machine and can be accessed by the pod
+  Normal   Created           2m6s   kubelet            spec.containers{worker}: Container created
+  Normal   Started           2m6s   kubelet            spec.containers{worker}: Container started

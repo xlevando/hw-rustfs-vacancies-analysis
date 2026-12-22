@@ -1,0 +1,6 @@
+=== Снапшоты gold.salary_by_skills ===
+ID: 670494201989553784, время: 1796396265583, операция: Operation.APPEND
+
+=== Снапшоты gold.salary_by_skills_v10 ===
+ID: 2741060037838641172, время: 1796396387903, операция: Operation.APPEND
+

@@ -1,0 +1,8 @@
+NAME                 COMPLETIONS   DURATION
+mapreduce-oom-test   <none>        <none>
+mapreduce-part-aa    1             2026-12-03T10:57:42Z
+mapreduce-part-ab    1             2026-12-03T10:57:42Z
+mapreduce-part-ac    1             2026-12-03T10:57:42Z
+mapreduce-part-ad    1             2026-12-03T10:57:42Z
+mapreduce-worker     1             2026-12-03T10:47:49Z
+oom-pure-test        <none>        <none>

@@ -1,0 +1,43 @@
+Name:             cpu-hungry-x9cff
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             <none>
+Labels:           batch.kubernetes.io/controller-uid=41fce5dc-9742-4d10-8a61-cca2b55ec8ef
+                  batch.kubernetes.io/job-name=cpu-hungry
+                  controller-uid=41fce5dc-9742-4d10-8a61-cca2b55ec8ef
+                  job-name=cpu-hungry
+Annotations:      <none>
+Status:           Pending
+IP:               
+IPs:              <none>
+Controlled By:    Job/cpu-hungry
+Containers:
+  worker:
+    Image:      my-mapreduce:latest
+    Port:       <none>
+    Host Port:  <none>
+    Requests:
+      cpu:        20
+      memory:     128Mi
+    Environment:  <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-7g9xs (ro)
+Conditions:
+  Type           Status
+  PodScheduled   False 
+Volumes:
+  kube-api-access-7g9xs:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason            Age   From               Message
+  ----     ------            ----  ----               -------
+  Warning  FailedScheduling  15s   default-scheduler  0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.
